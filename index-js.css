@@ -1,0 +1,68 @@
+body {
+    background-image: url("https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024,h_1024/wp-cms-2/2025/03/i-Glydways-Atlanta-02.jpg");
+    background-size: cover;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5); /* adjust transparency */
+    background-blend-mode: lighten; /* or try overlay, soft-light, multiply */
+
+    display: flex;
+    height: 100vh;              /* the background image will be full screen */
+    border-radius: 10px;
+
+}
+
+#container{
+    align-self: center;
+    background-color: rgb(243, 238, 233);
+    width: 70%;
+    max-width: 80%;
+    margin: auto; /*this will make it in the center*/
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+/* h1 {
+     margin-top: 70px;
+    margin-bottom: 10px; 
+} 
+*/
+hr{
+    background-color: black;
+    border-color: black;
+    height: 2px;
+}
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: darkred;
+    width: 150px;
+}
+
+#save-btn {
+    background: darkgreen;
+    width: 150px;
+}
+
+#reset-btn{
+    background-color: rgb(26, 26, 136);
+    width: 50px;
+    margin-left: 50px;
+}
